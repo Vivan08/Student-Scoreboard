@@ -1,9 +1,9 @@
 // src/App.jsx
 import React, { useState } from 'react';
-import Header from './components/Header';
-import StudentTable from './components/StudentTable';
-import AddStudentForm from './components/AddStudentForm';
-import SummaryTable from './components/SumarryTable'; // New Component
+import Header from './Components/Header';
+import StudentTable from './Components/StudentTable';
+import AddStudentForm from './Components/AddStudentForm';
+import SummaryTable from './Components/SumarryTable'; // New Component
 import './App.css';
 
 const App = () => {
